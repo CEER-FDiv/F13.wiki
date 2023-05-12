@@ -1,5 +1,5 @@
 |SI No|Name|SRN|Roll No.|Photo|
-|-----|----|---|--------|-----|
+|---4--|-Nupur Kaladgi---|--02FE22BEC043-|----615-|-----|
 |1|Wilfred Borges|02FE22BCS177|637|<img src="https://github.com/CEER-FDiv/F13/blob/main/wilfred01_1.jpg"/>|
 |2|Erron Pereira|02FE22BEC027|607||
 |3|Mrunali 
